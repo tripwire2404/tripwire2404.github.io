@@ -1,0 +1,35 @@
+{
+  "name": "ebanks-session",
+  "version": "1.0.0",
+  "description": "A collection of songs Mr. Gabriel Nehemiah Ebanks himself recorded with a famous artist the night before his trial.",
+  "main": "dist/server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix frontend run dev\" \"ts-node-dev --respawn --transpile-only src/server/index.ts\"",
+    "build": "npm --prefix frontend run build && tsc -p tsconfig.server.json",
+    "start": "node dist/server/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tripwire2404/tripwire2404.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tripwire2404/tripwire2404.github.io/issues"
+  },
+  "homepage": "https://github.com/tripwire2404/tripwire2404.github.io#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.2.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.1",
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
